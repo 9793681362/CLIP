@@ -1,0 +1,342 @@
+2025-08-15 09:41:29,990 - INFO - CLIP model loaded on cuda
+2025-08-15 09:41:30,256 - INFO - YOLO model loaded successfully
+2025-08-15 09:41:30,268 - INFO - Database initialized successfully
+2025-08-15 09:41:30,268 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 09:41:30,268 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 09:41:30,270 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 09:41:30,280 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 09:41:30,280 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 09:43:54,509 - INFO - 127.0.0.1 - - [15/Aug/2025 09:43:54] "[33mPOST /extract HTTP/1.1[0m" 404 -
+2025-08-15 09:45:23,384 - INFO - 127.0.0.1 - - [15/Aug/2025 09:45:23] "[33mPOST /keyframes HTTP/1.1[0m" 404 -
+2025-08-15 09:45:27,442 - INFO - 127.0.0.1 - - [15/Aug/2025 09:45:27] "[33mPOST /keyframes HTTP/1.1[0m" 404 -
+2025-08-15 09:45:33,126 - INFO - 127.0.0.1 - - [15/Aug/2025 09:45:33] "[33mPOST / HTTP/1.1[0m" 404 -
+2025-08-15 09:49:40,703 - INFO - Received uploaded file: 8989.mp4
+2025-08-15 09:49:40,705 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 09:49:40,705 - INFO - Starting keyframe extraction for: C:\Users\rick1\AppData\Local\Temp\tmpciprhno5.mp4
+2025-08-15 09:49:40,750 - INFO - Video info - FPS: 29.97002997002997, Total frames: 203, Duration: 6.77s
+2025-08-15 09:49:44,968 - INFO - Extraction complete: 0 keyframes extracted from C:\Users\rick1\AppData\Local\Temp\tmpciprhno5.mp4
+2025-08-15 09:49:44,969 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpciprhno5.mp4'
+2025-08-15 09:49:44,972 - INFO - 127.0.0.1 - - [15/Aug/2025 09:49:44] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 09:50:33,293 - INFO - Received uploaded file: 8989.mp4
+2025-08-15 09:50:33,294 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 09:50:33,295 - INFO - Starting keyframe extraction for: C:\Users\rick1\AppData\Local\Temp\tmp8yapmo2m.mp4
+2025-08-15 09:50:33,336 - INFO - Video info - FPS: 29.97002997002997, Total frames: 203, Duration: 6.77s
+2025-08-15 09:50:35,359 - INFO - Extraction complete: 0 keyframes extracted from C:\Users\rick1\AppData\Local\Temp\tmp8yapmo2m.mp4
+2025-08-15 09:50:35,362 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmp8yapmo2m.mp4'
+2025-08-15 09:50:35,369 - INFO - 127.0.0.1 - - [15/Aug/2025 09:50:35] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 09:51:16,910 - INFO - Received uploaded file: 352.mp4
+2025-08-15 09:51:16,911 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 09:51:16,911 - INFO - Starting keyframe extraction for: C:\Users\rick1\AppData\Local\Temp\tmp3kj4bg6w.mp4
+2025-08-15 09:51:16,946 - INFO - Video info - FPS: 25.0, Total frames: 618, Duration: 24.72s
+2025-08-15 09:51:17,630 - INFO - Extracted frame 1: api_keyframes\tmp3kj4bg6w\1.jpg (brightness: 24.1, humans: 1, confidence: 0.938)
+2025-08-15 09:51:17,961 - INFO - Extracted frame 2: api_keyframes\tmp3kj4bg6w\2.jpg (brightness: 24.0, humans: 1, confidence: 0.916)
+2025-08-15 09:51:18,330 - INFO - Extracted frame 3: api_keyframes\tmp3kj4bg6w\3.jpg (brightness: 23.9, humans: 1, confidence: 0.901)
+2025-08-15 09:51:18,749 - INFO - Extracted frame 4: api_keyframes\tmp3kj4bg6w\4.jpg (brightness: 23.9, humans: 1, confidence: 0.858)
+2025-08-15 09:51:19,173 - INFO - Extracted frame 5: api_keyframes\tmp3kj4bg6w\5.jpg (brightness: 23.9, humans: 1, confidence: 0.922)
+2025-08-15 09:51:19,594 - INFO - Extracted frame 6: api_keyframes\tmp3kj4bg6w\6.jpg (brightness: 23.9, humans: 1, confidence: 0.905)
+2025-08-15 09:51:20,020 - INFO - Extracted frame 7: api_keyframes\tmp3kj4bg6w\7.jpg (brightness: 24.3, humans: 1, confidence: 0.915)
+2025-08-15 09:51:20,427 - INFO - Extracted frame 8: api_keyframes\tmp3kj4bg6w\8.jpg (brightness: 24.5, humans: 1, confidence: 0.912)
+2025-08-15 09:51:20,906 - INFO - Extracted frame 9: api_keyframes\tmp3kj4bg6w\9.jpg (brightness: 24.5, humans: 1, confidence: 0.899)
+2025-08-15 09:51:21,322 - INFO - Extracted frame 10: api_keyframes\tmp3kj4bg6w\10.jpg (brightness: 24.2, humans: 1, confidence: 0.907)
+2025-08-15 09:51:21,710 - INFO - Extracted frame 11: api_keyframes\tmp3kj4bg6w\11.jpg (brightness: 24.4, humans: 1, confidence: 0.874)
+2025-08-15 09:51:22,091 - INFO - Extracted frame 12: api_keyframes\tmp3kj4bg6w\12.jpg (brightness: 24.4, humans: 1, confidence: 0.927)
+2025-08-15 09:51:22,480 - INFO - Extracted frame 13: api_keyframes\tmp3kj4bg6w\13.jpg (brightness: 24.4, humans: 1, confidence: 0.941)
+2025-08-15 09:51:22,903 - INFO - Extracted frame 14: api_keyframes\tmp3kj4bg6w\14.jpg (brightness: 24.3, humans: 1, confidence: 0.937)
+2025-08-15 09:51:23,347 - INFO - Extracted frame 15: api_keyframes\tmp3kj4bg6w\15.jpg (brightness: 24.1, humans: 1, confidence: 0.905)
+2025-08-15 09:51:23,791 - INFO - Extracted frame 16: api_keyframes\tmp3kj4bg6w\16.jpg (brightness: 23.9, humans: 1, confidence: 0.918)
+2025-08-15 09:51:24,234 - INFO - Extracted frame 17: api_keyframes\tmp3kj4bg6w\17.jpg (brightness: 24.1, humans: 1, confidence: 0.936)
+2025-08-15 09:51:24,671 - INFO - Extracted frame 18: api_keyframes\tmp3kj4bg6w\18.jpg (brightness: 24.2, humans: 1, confidence: 0.935)
+2025-08-15 09:51:25,096 - INFO - Extracted frame 19: api_keyframes\tmp3kj4bg6w\19.jpg (brightness: 23.6, humans: 1, confidence: 0.919)
+2025-08-15 09:51:25,440 - INFO - Extracted frame 20: api_keyframes\tmp3kj4bg6w\20.jpg (brightness: 23.9, humans: 1, confidence: 0.894)
+2025-08-15 09:51:25,482 - INFO - Extraction complete: 20 keyframes extracted from C:\Users\rick1\AppData\Local\Temp\tmp3kj4bg6w.mp4
+2025-08-15 09:51:25,485 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmp3kj4bg6w.mp4'
+2025-08-15 09:51:25,489 - INFO - 127.0.0.1 - - [15/Aug/2025 09:51:25] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:01:36,437 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:01:36,437 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:01:36,437 - INFO - Starting keyframe extraction for: C:\Users\rick1\AppData\Local\Temp\tmpkwwwrf1q.mp4
+2025-08-15 10:01:36,445 - INFO - Video info - FPS: 25.0, Total frames: 618, Duration: 24.72s
+2025-08-15 10:01:36,619 - INFO - Extracted frame 1: api_keyframes\tmpkwwwrf1q\1.jpg (brightness: 24.1, humans: 1, confidence: 0.938)
+2025-08-15 10:01:36,796 - INFO - Extracted frame 2: api_keyframes\tmpkwwwrf1q\2.jpg (brightness: 24.0, humans: 1, confidence: 0.916)
+2025-08-15 10:01:36,915 - INFO - Extracted frame 3: api_keyframes\tmpkwwwrf1q\3.jpg (brightness: 23.9, humans: 1, confidence: 0.901)
+2025-08-15 10:01:36,995 - INFO - Extracted frame 4: api_keyframes\tmpkwwwrf1q\4.jpg (brightness: 23.9, humans: 1, confidence: 0.858)
+2025-08-15 10:01:37,082 - INFO - Extracted frame 5: api_keyframes\tmpkwwwrf1q\5.jpg (brightness: 23.9, humans: 1, confidence: 0.922)
+2025-08-15 10:01:37,163 - INFO - Extracted frame 6: api_keyframes\tmpkwwwrf1q\6.jpg (brightness: 23.9, humans: 1, confidence: 0.905)
+2025-08-15 10:01:37,242 - INFO - Extracted frame 7: api_keyframes\tmpkwwwrf1q\7.jpg (brightness: 24.3, humans: 1, confidence: 0.915)
+2025-08-15 10:01:37,324 - INFO - Extracted frame 8: api_keyframes\tmpkwwwrf1q\8.jpg (brightness: 24.5, humans: 1, confidence: 0.912)
+2025-08-15 10:01:37,407 - INFO - Extracted frame 9: api_keyframes\tmpkwwwrf1q\9.jpg (brightness: 24.5, humans: 1, confidence: 0.899)
+2025-08-15 10:01:37,494 - INFO - Extracted frame 10: api_keyframes\tmpkwwwrf1q\10.jpg (brightness: 24.2, humans: 1, confidence: 0.907)
+2025-08-15 10:01:37,580 - INFO - Extracted frame 11: api_keyframes\tmpkwwwrf1q\11.jpg (brightness: 24.4, humans: 1, confidence: 0.874)
+2025-08-15 10:01:37,658 - INFO - Extracted frame 12: api_keyframes\tmpkwwwrf1q\12.jpg (brightness: 24.4, humans: 1, confidence: 0.927)
+2025-08-15 10:01:37,739 - INFO - Extracted frame 13: api_keyframes\tmpkwwwrf1q\13.jpg (brightness: 24.4, humans: 1, confidence: 0.941)
+2025-08-15 10:01:37,843 - INFO - Extracted frame 14: api_keyframes\tmpkwwwrf1q\14.jpg (brightness: 24.3, humans: 1, confidence: 0.937)
+2025-08-15 10:01:37,923 - INFO - Extracted frame 15: api_keyframes\tmpkwwwrf1q\15.jpg (brightness: 24.1, humans: 1, confidence: 0.905)
+2025-08-15 10:01:37,998 - INFO - Extracted frame 16: api_keyframes\tmpkwwwrf1q\16.jpg (brightness: 23.9, humans: 1, confidence: 0.918)
+2025-08-15 10:01:38,075 - INFO - Extracted frame 17: api_keyframes\tmpkwwwrf1q\17.jpg (brightness: 24.1, humans: 1, confidence: 0.936)
+2025-08-15 10:01:38,171 - INFO - Extracted frame 18: api_keyframes\tmpkwwwrf1q\18.jpg (brightness: 24.2, humans: 1, confidence: 0.935)
+2025-08-15 10:01:38,258 - INFO - Extracted frame 19: api_keyframes\tmpkwwwrf1q\19.jpg (brightness: 23.6, humans: 1, confidence: 0.919)
+2025-08-15 10:01:38,354 - INFO - Extracted frame 20: api_keyframes\tmpkwwwrf1q\20.jpg (brightness: 23.9, humans: 1, confidence: 0.894)
+2025-08-15 10:01:38,365 - INFO - Extraction complete: 20 keyframes extracted from C:\Users\rick1\AppData\Local\Temp\tmpkwwwrf1q.mp4
+2025-08-15 10:01:38,366 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpkwwwrf1q.mp4'
+2025-08-15 10:01:38,367 - INFO - 127.0.0.1 - - [15/Aug/2025 10:01:38] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:02:09,255 - INFO - CLIP model loaded on cuda
+2025-08-15 10:02:09,526 - INFO - YOLO model loaded successfully
+2025-08-15 10:02:09,527 - INFO - Database initialized successfully
+2025-08-15 10:02:09,527 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:02:09,527 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:02:09,529 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:02:09,536 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:02:09,536 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:02:13,613 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:02:13,613 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:02:13,613 - ERROR - Error in extract_keyframes
+Traceback (most recent call last):
+  File "C:\Users\rick1\Desktop\app\clip\keyframe_api.py", line 112, in extract_keyframes_endpoint
+    keyframes = extractor.extract_keyframes(video_path, max_frames=max_frames)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'KeyFrameExtractor' object has no attribute 'extract_keyframes'
+2025-08-15 10:02:13,616 - INFO - 127.0.0.1 - - [15/Aug/2025 10:02:13] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:03:14,862 - INFO - CLIP model loaded on cuda
+2025-08-15 10:03:15,145 - INFO - YOLO model loaded successfully
+2025-08-15 10:03:15,146 - INFO - Database initialized successfully
+2025-08-15 10:03:15,146 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:03:15,146 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:03:15,149 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:03:15,155 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:03:15,155 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:03:18,302 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:03:18,303 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:03:18,303 - ERROR - Error in extract_keyframes
+Traceback (most recent call last):
+  File "C:\Users\rick1\Desktop\app\clip\keyframe_api.py", line 112, in extract_keyframes_endpoint
+    keyframes = extractor.extract_keyframes(video_path, max_frames=max_frames)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: KeyFrameExtractor.extract_keyframes() got an unexpected keyword argument 'max_frames'
+2025-08-15 10:03:18,304 - INFO - 127.0.0.1 - - [15/Aug/2025 10:03:18] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:11:06,257 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:11:06,258 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:11:06,258 - ERROR - Error in extract_keyframes
+Traceback (most recent call last):
+  File "C:\Users\rick1\Desktop\app\clip\keyframe_api.py", line 112, in extract_keyframes_endpoint
+    keyframes = extractor.extract_keyframes(video_path, max_frames=max_frames)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: KeyFrameExtractor.extract_keyframes() got an unexpected keyword argument 'max_frames'
+2025-08-15 10:11:06,263 - INFO - 127.0.0.1 - - [15/Aug/2025 10:11:06] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:12:32,447 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:12:32,447 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:12:32,447 - ERROR - Error in extract_keyframes
+Traceback (most recent call last):
+  File "C:\Users\rick1\Desktop\app\clip\keyframe_api.py", line 112, in extract_keyframes_endpoint
+    keyframes = extractor.extract_keyframes(video_path, max_frames=max_frames)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: KeyFrameExtractor.extract_keyframes() got an unexpected keyword argument 'max_frames'
+2025-08-15 10:12:32,448 - INFO - 127.0.0.1 - - [15/Aug/2025 10:12:32] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:13:30,448 - INFO - CLIP model loaded on cuda
+2025-08-15 10:13:30,727 - INFO - YOLO model loaded successfully
+2025-08-15 10:13:30,728 - INFO - Database initialized successfully
+2025-08-15 10:13:30,728 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:13:30,728 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:13:30,730 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:13:30,737 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:13:30,737 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:13:33,597 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:13:33,597 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:13:35,235 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmp8vke14ii.mp4'
+2025-08-15 10:13:35,236 - INFO - 127.0.0.1 - - [15/Aug/2025 10:13:35] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:15:31,140 - INFO - CLIP model loaded on cuda
+2025-08-15 10:15:31,425 - INFO - YOLO model loaded successfully
+2025-08-15 10:15:31,426 - INFO - Database initialized successfully
+2025-08-15 10:15:31,426 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:15:31,426 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:15:31,428 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:15:31,436 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:15:31,436 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:15:39,814 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:15:39,814 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:15:41,609 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmprgbe4xih.mp4'
+2025-08-15 10:15:41,610 - INFO - 127.0.0.1 - - [15/Aug/2025 10:15:41] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:18:07,560 - INFO - CLIP model loaded on cuda
+2025-08-15 10:18:07,829 - INFO - YOLO model loaded successfully
+2025-08-15 10:18:07,830 - INFO - Database initialized successfully
+2025-08-15 10:18:07,830 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:18:07,830 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:18:07,832 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:18:07,842 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:18:07,842 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:18:14,870 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:18:14,871 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:18:16,796 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpu9tarefa.mp4'
+2025-08-15 10:18:16,797 - INFO - 127.0.0.1 - - [15/Aug/2025 10:18:16] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:18:57,583 - INFO - CLIP model loaded on cuda
+2025-08-15 10:18:57,875 - INFO - YOLO model loaded successfully
+2025-08-15 10:18:57,876 - INFO - Database initialized successfully
+2025-08-15 10:18:57,876 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:18:57,876 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:18:57,878 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:18:57,884 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:18:57,884 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:18:59,453 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:18:59,454 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:19:01,039 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmptf64_n9a.mp4'
+2025-08-15 10:19:01,040 - INFO - 127.0.0.1 - - [15/Aug/2025 10:19:01] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:20:02,521 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:20:02,521 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:20:03,672 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpurgybesj.mp4'
+2025-08-15 10:20:03,673 - INFO - 127.0.0.1 - - [15/Aug/2025 10:20:03] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:20:16,820 - INFO - CLIP model loaded on cuda
+2025-08-15 10:20:17,113 - INFO - YOLO model loaded successfully
+2025-08-15 10:20:17,114 - INFO - Database initialized successfully
+2025-08-15 10:20:17,114 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:20:17,114 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:20:17,115 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:20:17,123 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:20:17,123 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:20:19,501 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:20:19,501 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:20:21,053 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpedjk4chn.mp4'
+2025-08-15 10:20:21,054 - INFO - 127.0.0.1 - - [15/Aug/2025 10:20:21] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:22:44,850 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:22:44,850 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:22:46,096 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmprnnq24ux.mp4'
+2025-08-15 10:22:46,097 - INFO - 127.0.0.1 - - [15/Aug/2025 10:22:46] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:25:28,551 - INFO - CLIP model loaded on cuda
+2025-08-15 10:25:28,843 - INFO - YOLO model loaded successfully
+2025-08-15 10:25:28,844 - INFO - Database initialized successfully
+2025-08-15 10:25:28,845 - INFO - KeyFrameExtractor initialized, output dir: api_keyframes
+2025-08-15 10:25:28,845 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:25:28,846 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:25:28,854 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:25:28,854 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:25:32,779 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:25:32,779 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:25:34,408 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmp7t4cig8e.mp4'
+2025-08-15 10:25:34,409 - INFO - 127.0.0.1 - - [15/Aug/2025 10:25:34] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:28:37,584 - INFO - CLIP model loaded on cuda
+2025-08-15 10:28:37,868 - INFO - YOLO model loaded successfully
+2025-08-15 10:28:37,877 - INFO - Database initialized successfully
+2025-08-15 10:28:37,878 - INFO - KeyFrameExtractor initialized, output dir: C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:28:37,878 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:28:37,880 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:28:37,887 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:28:37,887 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:28:39,644 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:28:39,645 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:28:41,264 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpymrx877u.mp4'
+2025-08-15 10:28:41,265 - INFO - 127.0.0.1 - - [15/Aug/2025 10:28:41] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:30:10,063 - INFO - CLIP model loaded on cuda
+2025-08-15 10:30:10,335 - INFO - YOLO model loaded successfully
+2025-08-15 10:30:10,345 - INFO - Database initialized successfully
+2025-08-15 10:30:10,345 - INFO - KeyFrameExtractor initialized, output dir: C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:30:10,345 - INFO - KeyFrameExtractor initialized successfully, output to C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:30:10,346 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:30:10,353 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:30:10,353 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:30:12,381 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:30:12,382 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:30:13,990 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmp9w93gwy8.mp4'
+2025-08-15 10:30:13,991 - INFO - 127.0.0.1 - - [15/Aug/2025 10:30:13] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:31:40,522 - INFO - CLIP model loaded on cuda
+2025-08-15 10:31:40,793 - INFO - YOLO model loaded successfully
+2025-08-15 10:31:40,803 - INFO - Database initialized successfully
+2025-08-15 10:31:40,803 - INFO - KeyFrameExtractor initialized, output dir: C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:31:40,803 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:31:40,805 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:31:40,812 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:31:40,812 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:31:49,851 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:31:49,851 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:31:51,825 - ERROR - Error saving to database: no such table: keyframes
+2025-08-15 10:31:51,825 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpywsqhr6o.mp4'
+2025-08-15 10:31:51,827 - INFO - 127.0.0.1 - - [15/Aug/2025 10:31:51] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:34:39,117 - ERROR - Failed to initialize KeyFrameExtractor: KeyFrameExtractor.__init__() got an unexpected keyword argument 'db_path'
+2025-08-15 10:34:39,117 - ERROR - Extractor not initialized. Endpoints depending on it will return 500 until fixed.
+2025-08-15 10:34:39,119 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:34:39,129 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:34:39,130 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:34:41,190 - INFO - 127.0.0.1 - - [15/Aug/2025 10:34:41] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:36:11,031 - INFO - CLIP model loaded on cuda
+2025-08-15 10:36:11,309 - INFO - YOLO model loaded successfully
+2025-08-15 10:36:11,318 - INFO - Database initialized successfully
+2025-08-15 10:36:11,318 - INFO - KeyFrameExtractor initialized, output dir: C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:36:11,318 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:36:11,320 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:36:11,327 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:36:11,327 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:36:19,943 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:36:19,943 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:36:21,767 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpqk1coya5.mp4'
+2025-08-15 10:36:21,769 - INFO - 127.0.0.1 - - [15/Aug/2025 10:36:21] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:38:05,375 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:38:05,376 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:38:06,599 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpwf6pndlt.mp4'
+2025-08-15 10:38:06,599 - INFO - 127.0.0.1 - - [15/Aug/2025 10:38:06] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:43:45,327 - INFO - CLIP model loaded on cuda
+2025-08-15 10:43:45,604 - INFO - YOLO model loaded successfully
+2025-08-15 10:43:45,615 - INFO - Database initialized successfully
+2025-08-15 10:43:45,615 - INFO - KeyFrameExtractor initialized, output dir: C:\Users\rick1\Desktop\app\re-plan-api\media\cover
+2025-08-15 10:43:45,615 - INFO - KeyFrameExtractor initialized successfully
+2025-08-15 10:43:45,617 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:43:45,624 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:43:45,624 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:43:47,325 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:43:47,325 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:43:48,950 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmpu8o2k9k3.mp4'
+2025-08-15 10:43:48,951 - INFO - 127.0.0.1 - - [15/Aug/2025 10:43:48] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:44:11,155 - INFO - Received uploaded file: 352.mp4
+2025-08-15 10:44:11,156 - INFO - Starting keyframe extraction with max_frames=20
+2025-08-15 10:44:12,287 - WARNING - Failed to delete temp file: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'C:\\Users\\rick1\\AppData\\Local\\Temp\\tmplxmfci0q.mp4'
+2025-08-15 10:44:12,288 - INFO - 127.0.0.1 - - [15/Aug/2025 10:44:12] "POST /extract_keyframes HTTP/1.1" 200 -
+2025-08-15 10:45:14,104 - ERROR - Failed to initialize KeyFrameExtractor: KeyFrameExtractor.__init__() got an unexpected keyword argument 'db_path'
+2025-08-15 10:45:14,105 - ERROR - Extractor not initialized. Endpoints depending on it will return 500 until fixed.
+2025-08-15 10:45:14,106 - INFO - Starting KeyFrame Extraction API server...
+2025-08-15 10:45:14,115 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5002
+ * Running on http://172.20.10.9:5002
+2025-08-15 10:45:14,116 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 10:45:16,242 - INFO - 127.0.0.1 - - [15/Aug/2025 10:45:16] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
+2025-08-15 10:45:17,517 - INFO - 127.0.0.1 - - [15/Aug/2025 10:45:17] "[35m[1mPOST /extract_keyframes HTTP/1.1[0m" 500 -
